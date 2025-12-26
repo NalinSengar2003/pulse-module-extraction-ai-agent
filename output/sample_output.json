@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Module: User Authentication",
+    "description": "Auto-extracted module for Module: User Authentication",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Inputs: username, password",
+    "description": "Auto-extracted module for Inputs: username, password",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Outputs: access_token",
+    "description": "Auto-extracted module for Outputs: access_token",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Module: Payment Processing",
+    "description": "Auto-extracted module for Module: Payment Processing",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Inputs: card_details, amount",
+    "description": "Auto-extracted module for Inputs: card_details, amount",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Outputs: payment_status",
+    "description": "Auto-extracted module for Outputs: payment_status",
+    "inputs": [],
+    "outputs": []
+  }
+]

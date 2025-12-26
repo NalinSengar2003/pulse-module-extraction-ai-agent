@@ -1,0 +1,7 @@
+Module: User Authentication
+Inputs: username, password
+Outputs: access_token
+
+Module: Payment Processing
+Inputs: card_details, amount
+Outputs: payment_status

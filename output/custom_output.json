@@ -1,0 +1,26 @@
+[
+  {
+    "name": "User Authentication",
+    "description": "Auto-extracted module for User Authentication",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Payment Processing",
+    "description": "Auto-extracted module for Payment Processing",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Notification Service",
+    "description": "Auto-extracted module for Notification Service",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "name": "Analytics Module",
+    "description": "Auto-extracted module for Analytics Module",
+    "inputs": [],
+    "outputs": []
+  }
+]
